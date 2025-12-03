@@ -10,6 +10,10 @@ const config: StorybookConfig = {
     "@storybook/addon-a11y",
     "@storybook/addon-vitest",
     "storybook-addon-test-codegen",
+    {
+      name: "./addons/storybook-copy-shadcn",
+      options: {},
+    },
   ],
   framework: {
     name: "@storybook/nextjs-vite",
