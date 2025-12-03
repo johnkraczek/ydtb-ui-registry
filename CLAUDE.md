@@ -82,7 +82,7 @@ registry/ui/                           # Official shadcn/ui stories
 ## Component Development Patterns
 
 ### New Component Workflow
-Follow the documented process in `New-Component.md` which includes:
+Follow the documented process in `.claude/instructions/New-Component.md` which includes:
 1. Component implementation using shadcn/ui patterns
 2. Storybook stories with proper meta configuration
 3. Registry configuration with dependencies
