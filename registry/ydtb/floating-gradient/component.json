@@ -16,10 +16,12 @@
   "files": [
     {
       "path": "registry/ydtb/floating-gradient/floating-gradient.tsx",
+      "target": "components/background/floating-gradient.tsx",
       "type": "components:custom"
     },
     {
       "path": "registry/ydtb/floating-gradient/index.ts",
+      "target": "components/background/index.ts",
       "type": "components:custom"
     }
   ],

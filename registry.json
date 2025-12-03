@@ -1231,10 +1231,12 @@
       "files": [
         {
           "path": "registry/ydtb/floating-gradient/floating-gradient.tsx",
+          "target": "components/background/floating-gradient.tsx",
           "type": "registry:component"
         },
         {
           "path": "registry/ydtb/floating-gradient/index.ts",
+          "target": "components/background/index.ts",
           "type": "registry:component"
         },
         {
