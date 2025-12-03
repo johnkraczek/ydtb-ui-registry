@@ -1218,6 +1218,30 @@
           "type": "registry:component"
         }
       ]
+    },
+    {
+      "name": "floating-gradient-story",
+      "type": "registry:component",
+      "title": "Floating Gradient",
+      "description": "A decorative component with animated floating gradient backgrounds",
+      "categories": ["ui", "animation", "gradient", "decorative"],
+      "author": "Lloyd Richards <lloyd.d.richards@gmail.com>",
+      "registryDependencies": [],
+      "dependencies": ["framer-motion"],
+      "files": [
+        {
+          "path": "registry/ydtb/floating-gradient/floating-gradient.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/ydtb/floating-gradient/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/ydtb/floating-gradient/floating-gradient.stories.tsx",
+          "type": "registry:component"
+        }
+      ]
     }
   ]
 }

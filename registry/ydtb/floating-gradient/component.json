@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "default",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "tailwind.config.ts",
+    "css": "app/globals.css",
+    "baseColor": "slate",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils"
+  },
+  "files": [
+    {
+      "path": "registry/ydtb/floating-gradient/floating-gradient.tsx",
+      "type": "components:custom"
+    },
+    {
+      "path": "registry/ydtb/floating-gradient/index.ts",
+      "type": "components:custom"
+    }
+  ],
+  "registryDependencies": [],
+  "dependencies": [
+    "framer-motion"
+  ]
+}

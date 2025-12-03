@@ -1,0 +1,1 @@
+export { FloatingGradient } from "./floating-gradient"
